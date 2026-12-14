@@ -12,8 +12,6 @@ Proyecto escolar para monitorear temperatura y humedad con un sensor DHT22 y una
 
 ## Conexiones
 
-El programa define el pin de datos del DHT22 como **GPIO 4** (`DHTPIN 4`). Completa la tabla con el cableado real de tu montaje; consulta la etiqueta o ficha de tu módulo/sensor para alimentación y pinout.
-
 | DHT22 | ESP32 |
 |---|---|
 | DATA | GPIO 4 |
